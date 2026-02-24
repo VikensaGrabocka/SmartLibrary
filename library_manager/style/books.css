@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
+:root {
+	--lato: 'Lato', sans-serif;
+	--light: #F9F9F9;
+	--blue: #1C4D8D;
+	--grey: #eee;
+    --grey2: #E5E1DA;
+    --light-teal: #3BC1A8;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: var(--lato);
+  margin: 0;
+  background-color: var(--grey);
+}
+
+
+#page{
+    padding-top: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    padding-left: 20px;
+    padding-top: 20px;
+   
+}
+
+.book-card {
+    background: white;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.book-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain; 
+    margin-bottom: 5px;
+}
+
+.pagination{
+    padding-top: 20px;
+    text-align: center;
+}
+
+.pagination a {
+    text-decoration: none;
+    color: var(--blue);
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+       
+}
+
+/*Search bar style*/
+header {
+    padding-top: 20px;
+    display: flex;
+    justify-content: right;  
+    padding-right: 40px;
+}
+
+.form-input {
+    display: flex;                  
+    border-radius: 36px;      
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+
+header input {
+    height: 36px;
+    border: none;
+    background: var(--light);
+    padding: 0 16px;
+    outline: none;
+    color: var(--dark);
+    font-size: 16px;
+    flex: 1;                  
+    border-radius: 36px 0 0 36px;
+}
+
+header button {
+    border: none;
+    outline: none;
+    border-radius: 0 36px 36px 0;
+    cursor: pointer;
+    background-color: var(--blue);
+    color: var(--light);
+    font-size: 18px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/*Learn more button style*/
+.books-grid .book-card a {
+    text-decoration: none;
+}
+
+.books-grid .book-card .btn {
+    width: 90px;
+    background-color: var(--blue);
+    color: var(--light);
+    border-radius: 2px;
+    padding: 5px;
+    margin-top: 7px;
+}
+
+/*Layout format (menu,content,footer)*/
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+#page {
+    min-height: 100vh;     
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+}
+
+#content {
+    flex: 1;
+}
+
+
+
+
+

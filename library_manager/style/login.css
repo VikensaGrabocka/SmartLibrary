@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+
+/*Login style appears here*/
+
+:root {
+	--lato: 'Lato', sans-serif;
+	--light: #F9F9F9;
+	--blue: #1C4D8D;
+	--grey: #eee;
+    --grey2: #E5E1DA;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: var(--lato);
+  margin: 0;
+  background-color: var(--grey);
+}
+
+
+#content {
+    background: var(--light);
+    margin-top: 20px;
+    width: calc(100% / 2);
+    width: 400px;
+    height: 320px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#content h2{
+    text-align: center;
+    padding-top: 10px;
+
+}
+
+#content form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+   
+    
+}
+
+#content form p{
+    text-align: center;
+    font-size: 14px;
+    margin-top: 0px;
+}
+
+#content form label{
+  text-align: left;
+  padding-left: 90px;
+ 
+}
+
+
+#content form input{
+    width: 50%;
+    margin-left: 90px;
+    height: 30px;
+    border: 1px solid var(--grey2);
+    border-radius: 5px;
+    
+
+}
+
+#content form button{
+    width: 20%;
+    margin-left: 155px;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--blue);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    
+}
+
+/*Page layout style (menu, content, footer)*/
+#page {
+  padding-top:60px;
+  display: flex;
+  flex-direction: column;
+}
+
+#content {
+  flex: 1;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
+:root {
+	--lato: 'Lato', sans-serif;
+	--light: #F9F9F9;
+	--blue: #1C4D8D;
+	--grey: #eee;
+    --grey2: #E5E1DA;
+    --light-teal: #3BC1A8;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: var(--lato);
+  margin: 0;
+  background-color: var(--grey);
+}
+
+#content {
+    background: var(--light);
+    margin-top: 30px;
+    width: 700px;
+    height: 350px;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#content h2{
+    text-align: center;
+    padding-top: 10px;
+}
+
+#content h3{
+    margin-left: 15px;
+    margin-top: 0px;
+}
+
+#content form{
+    display: flex;
+	flex-direction: column;
+	gap: 20px
+}
+
+#content form #grouping{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+
+#content form p{
+    text-align: center;
+    font-size: 14px;
+    padding-left: 0px;
+    margin-top: 0px;
+}
+
+#content form label{
+  text-align: left;
+  padding-left: 185px;
+}
+
+
+#content form input{
+    width: 300px;
+	height: 30px;
+	border: 1px solid var(--grey2);
+    border-radius: 5px;
+    margin-left: 185px;
+}
+
+
+/*Register Button Style*/
+#content form button{
+    width: 20%;
+    margin-left: 265px;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--blue);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+#content form button:hover{
+    background-color: var(--light-teal);
+}
+
+/*Layout format (menu,content,footer)*/
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+#page {
+    min-height: 100vh;     
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+}
+
+#content {
+    flex: 1;
+}
+
+
+

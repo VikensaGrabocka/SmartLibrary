@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
+:root {
+	--lato: 'Lato', sans-serif;
+	--light: #F9F9F9;
+	--blue: #1C4D8D;
+	--grey: #eee;
+    --grey2: #E5E1DA;
+    --light-teal: #3BC1A8;
+    --red: #DB504A;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: var(--lato);
+  margin: 0;
+  background-color: var(--grey);
+}
+
+
+#page{
+    padding-top: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+
+#content{
+    background: var(--light);
+    margin-top: 20px;
+    width: 900px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+
+#description_section #book_data{
+    display: flex;
+}
+
+#description_section #book_data table th{
+    text-align: left;
+}
+
+
+table tr:nth-child(6) td{
+    text-align: justify;
+}
+
+table{
+    padding-right: 20px;
+}
+
+h1{
+    padding: 10px;
+    color: var(--blue)
+}
+
+figure{
+    margin-top: 0;
+    margin-top: 7px;
+    margin-right: 20px;
+}
+
+
+
+a {
+    text-decoration: none;
+    color: var(--light);
+
+}
+
+.btn {
+    width: 90px;
+    height: 30px;
+    background-color: var(--blue);
+    border-radius: 2px;
+    margin: auto;   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+     
+
+
+img{
+    height: 220px;
+    width: auto;
+}
+
+/*Reviews Style*/
+h5{
+    margin-bottom: 0;
+}
+
+#reviews_section{
+    padding-bottom: 20px;
+}
+#reviews{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    gap:10px;
+}
+
+.review{
+    width: 800px;
+    border: 2px solid var(--blue);
+    padding-left: 20px;
+    border: 1px solid var(--grey2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.date_content{
+    margin-top: 0;
+    padding-top: 0;
+    font-size: 0.85rem;
+    
+}
+
+.date{
+    font-style: italic;
+}
+
+/*Request Book modal style*/
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: var(--light);
+  padding: 20px;
+  width: 320px;
+  border-radius: 8px;
+}
+
+.modal label {
+  display: block;
+  margin-top: 10px;
+}
+
+.modal input{
+    width: 200px;
+    border: 1px solid var(--grey2);
+    border-radius: 5px;
+}
+
+label{
+    display: flex;
+    flex-direction: column;
+}
+
+.modal h2{
+    text-align: center;
+    margin-top: 8px;
+
+}
+
+.modal form{
+    padding-left: 50px;
+}
+
+.modal-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 85px;
+}
+
+#closeModalBtn{
+    background-color: var(--red);
+    border: 2px solid var(--red);
+    border-radius: 2px;
+    color: var(--light);
+    cursor: pointer;
+}
+
+#submitBtn{
+    background-color: var(--light-teal);
+    border: 2px solid var(--light-teal);
+    border-radius: 2px;
+    color: var(--light);
+    cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+
+/*Layout format (menu,content,footer)*/
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+#page {
+    min-height: 100vh;     
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+}
+
+#content {
+    flex: 1;
+}
+
+
+
+#messageDisplay{
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    justify-content: center; 
+    text-align: center;    
+    gap: 5px;     
+
+}
+
+i {
+    display: block;
+	width: 80px;
+	height: 50px;
+	font-size: 50px;	
+}
+
+#wrong {
+	color: var(--red);
+}
+
+#correct {
+	color: var(--light-teal);
+}
+
+
+.msg{
+    text-align: center;
+}
+
+.msg a{
+    color: var(--blue);
+}

@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
+:root {
+	--lato: 'Lato', sans-serif;
+	--light: #F9F9F9;
+	--blue: #1C4D8D;
+	--grey: #eee;
+    --grey2: #E5E1DA;
+    --light-teal: #3BC1A8;
+}
+
+
+h1{
+    color: var(--dark);
+	font-family: var(--poppins);
+    padding-bottom: 10px;
+    text-align: left;
+    font-size: 25px;
+    text-align: center;
+    padding-top: 10px;
+	
+}
+
+body{
+    background-color: var(--grey);
+}
+
+#page{
+    padding-top: 60px;
+}
+
+.container{
+    width: 800px;
+    background-color: var(--light);
+    border-radius: 5px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    margin-bottom: 30px;
+}
+
+
+#features{
+    width: 800px;
+    margin: auto;
+    background-color: var(--light);
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#features .row{
+    display: grid;                  
+    grid-template-columns: repeat(3, 1fr); 
+    padding: 10px 10px;             
+    margin: auto auto;                 
+}
+
+.feature {
+    text-align: center;
+    border: 1px solid var(--grey2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    height: 150px;
+    border-radius: 8px;
+}
+
+figure{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+h5 {
+    font-size: 16px;
+}
+
+
+/*Carousel Style*/
+
+.book-cover {
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+  height: 200px;
+}
+
+.book-cover:hover {
+  transform: scale(1.05);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+
+/*FAQ Style*/
+
+.bsb-faq-3 {
+    color: black;
+    font-family: var(--poppins);
+   
+}
+
+.bsb-faq-3 .accordion-button {
+    color: black;
+    background-color: transparent;
+}
+
+.bsb-faq-3 .accordion-body {
+    color: black;
+}
+
+.bsb-faq-3 .accordion-button::after {
+    filter: invert(1);
+}
+
+/*Layout format (menu,content,footer)*/
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+#page {
+    min-height: 100vh;     
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+}
+
+#content {
+    flex: 1;
+}
+
+
+
+
+
+
+
+
+
+
+

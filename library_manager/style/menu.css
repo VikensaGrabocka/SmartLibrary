@@ -1,0 +1,46 @@
+/* Menu Style appears here */
+--root{
+    ---blue: #1C4D8D;
+}
+
+.logo{
+    margin-top: 0px;
+    height: 55px;
+    width: auto;
+    margin-left: 35px;
+}
+
+html{
+    margin: 0px;
+}
+
+nav{
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    display: flex;
+    align-items: center;
+    gap: 890px;
+    background-color: var(--light);
+    position:fixed;
+    height: 60px;
+    width: 100%;
+    z-index: 9999;
+}   
+
+nav #menuOptions{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a{
+    color: var(--dark);
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none !important;
+}
+
+nav a:hover{
+    color: var(--blue);
+}
